@@ -1,0 +1,103 @@
+@import '@fontsource-variable/outfit';
+@import '@fontsource-variable/fraunces';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Outfit Variable', system-ui, sans-serif;
+  --font-display: 'Fraunces Variable', Georgia, serif;
+
+  /* Palette: warm cream canvas, deep forest green primary, terracotta accent */
+  --color-cream-50: #fdfbf6;
+  --color-cream-100: #f7f3ea;
+  --color-cream-200: #efe8d8;
+  --color-cream-300: #e3d9c2;
+
+  --color-forest-50: #eef4ee;
+  --color-forest-100: #d6e5d6;
+  --color-forest-200: #aecbae;
+  --color-forest-300: #7fac81;
+  --color-forest-400: #558a59;
+  --color-forest-500: #3b6f40;
+  --color-forest-600: #2f5a34;
+  --color-forest-700: #27492b;
+  --color-forest-800: #1f3a23;
+  --color-forest-900: #172b1a;
+
+  --color-terra-100: #fbe6da;
+  --color-terra-200: #f4c6ac;
+  --color-terra-300: #e99f78;
+  --color-terra-400: #dd7c4e;
+  --color-terra-500: #c96336;
+  --color-terra-600: #a94e28;
+  --color-terra-700: #873e21;
+
+  --color-ink-900: #1c241c;
+  --color-ink-700: #3a453a;
+  --color-ink-500: #5f6b5f;
+  --color-ink-300: #97a197;
+
+  --shadow-soft: 0 1px 2px rgb(28 36 28 / 0.05), 0 4px 16px rgb(28 36 28 / 0.06);
+  --shadow-lift: 0 2px 4px rgb(28 36 28 / 0.06), 0 10px 30px rgb(28 36 28 / 0.1);
+
+  --animate-fade-up: fade-up 0.35s ease both;
+  --animate-fade-in: fade-in 0.25s ease both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+html {
+  background: var(--color-cream-100);
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink-900);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+
+/* Typing indicator for chat */
+.typing-dot {
+  animation: typing-bounce 1.2s infinite ease-in-out;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+@keyframes typing-bounce {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+/* Subtle scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-cream-300) transparent;
+}

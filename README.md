@@ -2,8 +2,8 @@
 
 **Healthier versions of the food you already love.**
 
-🔗 **Live app:** https://nourish-habit.vercel.app
-📄 **Landing page:** https://nourish-habit.vercel.app/landing
+📄 **See what it does:** https://nourish-habit.vercel.app/landing
+🚀 **Try it now:** https://nourish-habit.vercel.app
 
 Nourish is a free meal-planning app for people who struggle to build healthy
 eating habits. Instead of prescribing generic "diet food", it takes what you
